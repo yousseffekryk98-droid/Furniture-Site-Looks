@@ -1,0 +1,23 @@
+{
+  "name": "furniture-site-looks",
+  "version": "1.0.0",
+  "description": "Furniture Site Looks - Premium Furniture E-commerce Website",
+  "type": "module",
+  "scripts": {
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "furniture",
+    "premium",
+    "seating",
+    "chairs",
+    "luxury"
+  ],
+  "author": "Furniture Site Looks",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

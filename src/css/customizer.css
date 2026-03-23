@@ -1,0 +1,102 @@
+/* ─── CUSTOMIZER ────────────────────────────────── */
+#customizer {
+  padding: 7rem 4rem;
+  background: var(--cream);
+}
+
+.customizer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 5rem;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+.customizer-preview {
+  background: white;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.08);
+}
+
+#custom-chair {
+  transition: all 0.5s ease;
+  width: 100%;
+  max-width: 380px;
+}
+
+.custom-options {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.custom-group h4 {
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--warm-grey);
+  margin-bottom: 1.2rem;
+}
+
+.swatch-row {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid transparent;
+  transition: all 0.25s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.swatch:hover,
+.swatch.active {
+  border-color: var(--charcoal);
+  transform: scale(1.15);
+}
+
+.material-btns {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.material-btn {
+  padding: 0.6rem 1.3rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border: 1.5px solid var(--sand);
+  background: white;
+  cursor: pointer;
+  color: var(--warm-grey);
+  transition: all 0.25s;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.material-btn.active {
+  background: var(--charcoal);
+  color: var(--cream);
+  border-color: var(--charcoal);
+}
+
+.custom-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  color: var(--cognac);
+}
+
+.custom-price span {
+  font-size: 0.75rem;
+  font-family: 'Montserrat', sans-serif;
+  color: var(--warm-grey);
+  letter-spacing: 0.1em;
+}
