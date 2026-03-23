@@ -1,0 +1,38 @@
+/* ─── BUTTONS ─────────────────────────────────── */
+.btn-primary {
+  background: var(--charcoal);
+  color: var(--cream);
+  padding: 1rem 2.5rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.btn-primary:hover {
+  background: var(--cognac);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--charcoal);
+  padding: 1rem 2.5rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1.5px solid var(--charcoal);
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.btn-outline:hover {
+  border-color: var(--cognac);
+  color: var(--cognac);
+}
